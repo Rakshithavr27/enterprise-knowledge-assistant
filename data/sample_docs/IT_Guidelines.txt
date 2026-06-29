@@ -1,0 +1,9 @@
+IT Security Guidelines
+
+Password Policy: Passwords must be at least 12 characters with uppercase, lowercase, numbers and symbols. Passwords expire every 90 days.
+
+VPN: All remote work requires VPN connection. Download Cisco AnyConnect from IT portal.
+
+Software Installation: No unauthorized software. Submit request via helpdesk.
+
+Data Backup: Personal drives backed up weekly. Contact IT for issues.
